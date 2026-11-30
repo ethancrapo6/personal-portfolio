@@ -330,3 +330,17 @@ nav .nav-links {
     grid-template-columns: 3fr 2fr;
     gap: 40px;
 }
+
+/*Bolding clickable headers*/
+.skill-card summary {
+    font-weight: bold;
+    color:#4b1f2b;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
+
+/*creates color on hover affect*/
+.skill-card:hover {
+    border-color:#4b1f2b;
+}
