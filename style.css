@@ -314,3 +314,10 @@ nav .nav-links {
 .career-page section {
     margin-bottom: 60px;
 }
+
+/*Career page card creation*/
+.skill-card {
+    background-color:#fffcf7;
+    border: 2px solid #e8d8c5;
+    border-radius:12px;
+}
