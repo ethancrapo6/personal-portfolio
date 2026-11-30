@@ -323,4 +323,10 @@ nav .nav-links {
     padding:24px;
 }
 
-/*
+/*MAKING STATEMENT AND EDUCATION NEXT TO EACHOTHER*/
+.career-intro {
+    display:grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+}
+]
