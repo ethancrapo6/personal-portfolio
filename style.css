@@ -364,6 +364,7 @@ nav .nav-links {
     font-size: 24px;
     font-family: 'Fin Serif Display', Georgia, serif;
     margin-top: 0;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
 
 /* fixes the margins of title*/
