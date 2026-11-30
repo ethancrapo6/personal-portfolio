@@ -330,6 +330,7 @@ nav .nav-links {
     transition: border-color 0.3s ease;
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
+
 /*MAKING STATEMENT AND EDUCATION NEXT TO EACHOTHER*/
 .career-overview {
     display:grid;
@@ -346,4 +347,5 @@ nav .nav-links {
 /*creates color on hover affect*/
 .skill-card:hover {
     border-color:#4b1f2b;
+    transform: translateY(-5px);
 }
