@@ -301,6 +301,7 @@ nav .nav-links {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+    align-items: start;
 }
 
 /*CHANGE FONT OF H2 (Career page) */
