@@ -303,3 +303,9 @@ nav .nav-links {
     gap: 24px;
 }
 
+/*CHANGE FONT OF H2 (Career page) */
+.career-page h2 {
+    font-family:'Fin Serif Display', Georgia, serif;
+    color:#4b1f2b;
+    font-size:36px;
+}
