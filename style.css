@@ -323,7 +323,10 @@ nav .nav-links {
     border-radius:12px;
     padding:24px;
 }
-
+/*shadow effect to education card */
+.education-card{
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
 /*Shadow effect only to .skill-card*/
 .skill-card{
     cursor: pointer;
