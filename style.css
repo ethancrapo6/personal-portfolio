@@ -324,6 +324,12 @@ nav .nav-links {
     padding:24px;
 }
 
+/*Shadow effect only to .skill-card*/
+.skill-card{
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
 /*MAKING STATEMENT AND EDUCATION NEXT TO EACHOTHER*/
 .career-overview {
     display:grid;
@@ -335,9 +341,6 @@ nav .nav-links {
 .skill-card summary {
     font-weight: bold;
     color:#4b1f2b;
-    cursor: pointer;
-    transition: border-color 0.3s ease;
-    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
 
 /*creates color on hover affect*/
