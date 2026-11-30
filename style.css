@@ -309,3 +309,8 @@ nav .nav-links {
     color:#4b1f2b;
     font-size:36px;
 }
+
+/* Career Page Section Spacing*/
+.career-page section {
+    margin-bottom: 60px;
+}
