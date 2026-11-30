@@ -317,7 +317,7 @@ nav .nav-links {
 }
 
 /*Career page card creation*/
-.skill-card, .education-card {
+.skill-card, .education-card, .project-card{
     background-color:#fffcf7;
     border: 2px solid #e8d8c5;
     border-radius:12px;
@@ -351,4 +351,22 @@ nav .nav-links {
 .skill-card:hover {
     border-color:#4b1f2b;
     transform: translateY(-5px);
+}
+
+/*Technical projects layout*/
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:25px;
+}
+.project-card h3 {
+    color:#4b1f2b;
+    font-size: 24px;
+    font-family: 'Fin Serif Display', Georgia, serif;
+    margin-top: 0;
+}
+
+/* fixes the margins of title*/
+.career-intro h1{
+    margin-bottom:15px;
 }
