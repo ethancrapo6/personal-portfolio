@@ -324,7 +324,7 @@ nav .nav-links {
 }
 
 /*MAKING STATEMENT AND EDUCATION NEXT TO EACHOTHER*/
-.career-intro {
+.career-overview {
     display:grid;
     grid-template-columns: 3fr 2fr;
     gap: 40px;
