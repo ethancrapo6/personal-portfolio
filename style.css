@@ -368,6 +368,7 @@ nav .nav-links {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap:25px;
+    align-items: start;
 }
 .project-card h3 {
     color:#4b1f2b;
