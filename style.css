@@ -328,6 +328,11 @@ nav .nav-links {
 .project-card {
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
+
+.project-card summary {
+    cursor: pointer;
+    color:#4b1f2b
+}
 /*shadow effect to education card */
 .education-card{
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
