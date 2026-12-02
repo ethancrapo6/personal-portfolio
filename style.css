@@ -397,7 +397,7 @@ nav .nav-links {
 /*Timeline layout for career roadmap*/
 .timeline {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
     align-items: start;
 }
@@ -412,7 +412,7 @@ nav .nav-links {
 
 /*Timeline button styling*/
 .timeline-controls {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(5, 1fr);
     gap: 15px;
     margin-bottom: 25px;
     display: grid;
