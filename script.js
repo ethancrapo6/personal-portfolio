@@ -10,7 +10,7 @@ items.forEach(function(item) {
 
 //Displays the first milestone automatically
 items[0].style.display = "block";
-
+buttons[0].classList.add('active');
 console.log(buttons.length);
 console.log(items.length);
 
@@ -28,4 +28,3 @@ buttons.forEach(function(button, index) {
         items[index].style.display = "block";
     });
 });    
-
