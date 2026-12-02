@@ -428,6 +428,7 @@ nav .nav-links {
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.3s ease, color 0.3s ease;
+    position: relative;
 }
 
 /*Timeline button hover effect*/
@@ -440,4 +441,17 @@ nav .nav-links {
 .timeline-button.active{
 background-color: #4b1f2b;
 color:#fffcf7
+}
+
+//Creates circle to follow for roadmap
+.timeline-button::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #4b1f2b;
+    border-radius: 50%;
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    translate: translateX(-50%);
 }
