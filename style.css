@@ -468,3 +468,12 @@ color:#fffcf7
     width: 80%;
     left: 10%;
 }
+
+/*highlight to timeline*/
+.timeline-button.active::before {
+    width: 18px;
+    height: 18px;
+    top: -28px;
+    box-shadow: 0px 0px 0px 6px rgba(75, 31, 43, 0.15);
+    
+}
