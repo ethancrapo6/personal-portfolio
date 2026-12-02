@@ -8,7 +8,7 @@ console.log(items.length);
 
 buttons.forEach(function(button, index) {
     button.addEventListener("click", function() {
-        console.log("index");
+        console.log(index);
     });
 });    
 
