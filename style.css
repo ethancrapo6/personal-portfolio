@@ -443,7 +443,8 @@ background-color: #4b1f2b;
 color:#fffcf7
 }
 
-//Creates circle to follow for roadmap
+/*Creates circle to follow for roadmap */
+
 .timeline-button::before {
     content: "";
     width: 12px;
@@ -453,5 +454,5 @@ color:#fffcf7
     position: absolute;
     top: -25px;
     left: 50%;
-    translate: translateX(-50%);
+    transform: translateX(-50%);
 }
