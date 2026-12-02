@@ -11,7 +11,7 @@ buttons.forEach(function(button, index) {
         console.log(index); 
         
         items.forEach(function(item){
-            items.style.display = "none";   
+            item.style.display = "none";   
         });  
     });
 });    
