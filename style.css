@@ -412,7 +412,7 @@ nav .nav-links {
 
 /*Timeline button styling*/
 .timeline-controls {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: 1fr;
     gap: 15px;
     margin-bottom: 25px;
     display: grid;
