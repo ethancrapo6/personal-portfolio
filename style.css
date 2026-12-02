@@ -416,7 +416,7 @@ nav .nav-links {
     gap: 15px;
     margin-bottom: 25px;
     display: grid;
-
+    position: relative;
 }
 
 /*Timeline button styling*/
