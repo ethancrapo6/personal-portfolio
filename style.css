@@ -317,7 +317,7 @@ nav .nav-links {
 }
 
 /*Career page card creation*/
-.skill-card, .education-card, .project-card{
+.skill-card, .education-card, .project-card, .timeline-item {
     background-color:#fffcf7;
     border: 2px solid #e8d8c5;
     border-radius:12px;
@@ -382,3 +382,19 @@ nav .nav-links {
     margin-bottom:15px;
 }
 
+/*Makes the timeline color for career roadmap*/
+.timeline-year {
+    background-color:#4b1f2b;
+    color:#fffcf7;
+    font-weight:bold;
+    padding: 6px 8px;
+    display:inline-block
+}
+
+/*Timeline layout for career roadmap*/
+.timeline {
+    display: grid;
+    grid-template-columns: repeat (5, 1fr);
+    gap: 20px;
+    align-items: start;
+}
