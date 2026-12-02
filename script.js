@@ -3,6 +3,14 @@ console.log("JavaScript is connected!");
 const buttons = document.querySelectorAll(".timeline-button");
 const items= document.querySelectorAll(".timeline-item");
 
+//Hides the roadmap off the jump
+items.forEach(function(item) {
+    item.style.display = "none";
+});
+
+//Displays the first milestone automatically
+items[0].style.display = "block";
+
 console.log(buttons.length);
 console.log(items.length);
 
