@@ -533,3 +533,25 @@ color:#fffcf7
     margin-bottom: 12px;
     line-height: 1.6;
 }
+
+/* Community and volunteer involvement */
+.volunteer-card {
+    background-color: #fffcf7;
+    border: 2px solid #e8d8c5;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
+
+.volunteer-card h3 {
+    font-family: "Fin Serif Display", Georgia, serif;
+    color: #4b1f2b;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.volunteer-card li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
