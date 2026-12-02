@@ -325,18 +325,20 @@ nav .nav-links {
 }
 
 /*Shadow effect to project card */
-.project-card {
+.project-card, .timeline-item {
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
 
 .project-card summary {
     cursor: pointer;
-    color:#4b1f2b
+    color:#4b1f2b;
 }
+
 /*shadow effect to education card */
 .education-card{
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
+
 /*Shadow effect only to .skill-card*/
 .skill-card{
     cursor: pointer;
@@ -388,7 +390,7 @@ nav .nav-links {
     color:#fffcf7;
     font-weight:bold;
     padding: 6px 8px;
-    display:inline-block
+    display:inline-block;
     border-radius:8px;
 }
 
@@ -398,4 +400,12 @@ nav .nav-links {
     grid-template-columns: repeat(5, 1fr);
     gap: 20px;
     align-items: start;
+}
+
+/*Timeline heading styling */
+.timeline-item h3 {
+    color:#4b1f2b;
+    font-family: 'Fin Serif Display', Georgia, serif;
+    font-size: 22px;
+    margin-top: 12px;
 }
