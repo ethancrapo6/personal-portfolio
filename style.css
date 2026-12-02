@@ -505,3 +505,31 @@ color:#fffcf7
     margin-bottom: 12px;
     line-height: 1.6;
 }
+
+/* Academic goals and achievements */
+.academic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.academic-card {
+    background-color: #fffcf7;
+    border: 2px solid #e8d8c5;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
+
+.academic-card h3 {
+    font-family: "Fin Serif Display", Georgia, serif;
+    color: #4b1f2b;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.academic-card li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
