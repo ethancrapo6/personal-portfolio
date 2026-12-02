@@ -461,7 +461,7 @@ color:#fffcf7
 .timeline-controls::before {
     content: "";
     height: 2px;
-    background-color: #e8d8c5;
+    background-color: #c9b3a7;
     position: absolute;
     top: -20px;
     width: 80%;
