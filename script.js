@@ -4,3 +4,8 @@ const items= document.querySelectorAll(".timeline-item");
 
 console.log(buttons.length);
 console.log(items.length);
+
+buttons[0].addEventListener("click", function() {
+    console.log("First button clicked!");
+});
+
