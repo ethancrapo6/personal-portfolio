@@ -389,12 +389,13 @@ nav .nav-links {
     font-weight:bold;
     padding: 6px 8px;
     display:inline-block
+    border-radius:8px;
 }
 
 /*Timeline layout for career roadmap*/
 .timeline {
     display: grid;
-    grid-template-columns: repeat (5, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 20px;
     align-items: start;
 }
