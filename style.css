@@ -416,6 +416,7 @@ nav .nav-links {
     gap: 15px;
     margin-bottom: 25px;
     display: grid;
+
 }
 
 /*Timeline button styling*/
@@ -444,7 +445,6 @@ color:#fffcf7
 }
 
 /*Creates circle to follow for roadmap */
-
 .timeline-button::before {
     content: "";
     width: 12px;
@@ -455,4 +455,15 @@ color:#fffcf7
     top: -25px;
     left: 50%;
     transform: translateX(-50%);
+}
+
+/*Time line active line */
+.timeline-controls::before {
+    content: "";
+    height: 2px;
+    background-color: #e8d8c5;
+    position: absolute;
+    top: -20px;
+    width: 80%;
+    left: 10%;
 }
