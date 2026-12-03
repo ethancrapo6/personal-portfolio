@@ -601,6 +601,12 @@ color:#fffcf7
     margin-top: 0;
 }
 
+
+
+
+
+/*ABOUT ME CSS*/
+
 /*My story style */
 .about-story h2 {
     font-family: "Fin Serif Display", Georgia, serif;
@@ -615,4 +621,18 @@ color:#fffcf7
     font-size: 42px;
     color: #4b1f2b;
     margin-bottom: 30px;
+}
+
+/*Making a grid for about me*/
+.about-story {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/*Making placeholder box for img*/
+.about-story-image {
+    background-color: #e8d8c5;
+    border-radius: 8px;
+    min-height: 400px;
 }
