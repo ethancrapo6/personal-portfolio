@@ -636,3 +636,23 @@ color:#fffcf7
     border-radius: 8px;
     min-height: 400px;
 }
+
+
+/*RESUME PAGE CSS*/
+
+/*Headings the same*/
+.resume-objective h2, .resume-education h2, .resume-skills h2 {
+     font-family: "Fin Serif Display", Georgia, serif;
+    font-size: 42px;
+    color: #4b1f2b;
+    margin-bottom: 30px;
+}
+
+/*Card background made*/
+.resume-education-card, .resume-projects-card, .resume-skills-card {
+    background-color: #fffcf7;
+    border: 2px solid #e8d8c5;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
+}
