@@ -642,14 +642,14 @@ color:#fffcf7
 
 /*Headings the same*/
 .resume-objective h2, .resume-education h2, .resume-skills h2, .resume-projects h2 {
-     font-family: "Fin Serif Display", Georgia, serif;
+    font-family: "Fin Serif Display", Georgia, serif;
     font-size: 42px;
     color: #4b1f2b;
     margin-bottom: 30px;
 }
 
 /*Card background made*/
-.resume-education-card, .resume-projects-card, .resume-skills-card {
+.resume-objective-card, .resume-education-card, .resume-projects-card, .resume-skills-card {
     background-color: #fffcf7;
     border: 2px solid #e8d8c5;
     border-radius: 12px;
@@ -657,20 +657,36 @@ color:#fffcf7
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
 
-/*Resume: objective next to education*/
-.resume-overview {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    gap: 40px;
-    align-items: start;
+/*Objective text fills its card (beats the 650px limit on main p)*/
+main .resume-objective-card p {
+    max-width: none;
+    margin: 0;
 }
 
-/*Resume: three project cards in a row*/
+/*Resume: objective next to education, equal height*/
+.resume-overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+}
+
+/*Resume: each column stacks heading then card, card grows to fill*/
+.resume-objective, .resume-education {
+    display: flex;
+    flex-direction: column;
+}
+
+.resume-objective-card, .resume-education-card {
+    flex: 1;
+}
+
+/*Resume: three project cards in a row, equal height*/
 .resume-projects-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    align-items: start;
+    align-items: stretch;
 }
 
 /*Resume: card headings*/
