@@ -657,3 +657,37 @@ color:#fffcf7
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
 
+/*Resume: objective next to education*/
+.resume-overview {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/*Resume: three project cards in a row*/
+.resume-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/*Resume: card headings*/
+.resume-education-card h3, .resume-projects-card h3 {
+    font-family: "Fin Serif Display", Georgia, serif;
+    color: #4b1f2b;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/*Resume: tighter bullet lists inside cards*/
+.resume-projects-card ul, .resume-skills-card ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+/*Resume: space under each section*/
+.resume-overview, .resume-projects, .resume-skills {
+    margin-bottom: 60px;
+}
