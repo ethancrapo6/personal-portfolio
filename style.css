@@ -641,7 +641,7 @@ color:#fffcf7
 /*RESUME PAGE CSS*/
 
 /*Headings the same*/
-.resume-objective h2, .resume-education h2, .resume-skills h2 {
+.resume-objective h2, .resume-education h2, .resume-skills h2, .resume-projects h2 {
      font-family: "Fin Serif Display", Georgia, serif;
     font-size: 42px;
     color: #4b1f2b;
@@ -656,3 +656,4 @@ color:#fffcf7
     padding: 24px;
     box-shadow: -3px 7px 20px rgba(75, 31, 43, 0.25);
 }
+
